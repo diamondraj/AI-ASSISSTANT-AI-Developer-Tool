@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background: #090f1d;
+    color: #f7faff;
+    color-scheme: dark;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+  }
+  button:disabled { opacity: .55; cursor: not-allowed; }
+  :focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; }
+  h2 { @apply text-lg font-semibold tracking-tight; }
+  h3 { @apply font-semibold text-blue-300 text-[15px]; }
+}
+
+@layer components {
+  .panel { @apply bg-[#111b2f] border border-[#263651] p-4 sm:p-5 rounded-2xl min-w-0; }
+  .panel-title { @apply flex items-center justify-between min-h-10 mb-4; }
+  .well { @apply block w-full bg-[#0b1425] border border-[#2c3d58] rounded-xl h-[406px]; }
+  @media (max-width: 600px) {
+    .well { height: 396px; overflow: auto; }
+  }
+}
