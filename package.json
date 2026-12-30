@@ -1,0 +1,40 @@
+{
+  "name": "ai-assisstant-ai-developer-tool",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --test analysis.test.mjs"
+  },
+  "dependencies": {
+    "@langchain/textsplitters": "^1.0.1",
+    "next": "16.2.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.2",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^3.4.1"
+  },
+  "description": "AI ASSISSTANT- AI Developer Tool",
+  "author": {
+    "name": "Diamond Tirthankar Raj",
+    "url": "https://github.com/diamondraj2574-cloud"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diamondraj2574-cloud/AI-ASSISSTANT-AI-Developer-Tool.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diamondraj2574-cloud/AI-ASSISSTANT-AI-Developer-Tool/issues"
+  },
+  "homepage": "https://github.com/diamondraj2574-cloud/AI-ASSISSTANT-AI-Developer-Tool#readme",
+  "type": "module"
+}
